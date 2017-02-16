@@ -25,3 +25,17 @@ Kits:
 **essentials.kits.(kit name)** = the permission to allow a player to use a specific kit, i recommend making all your kit names lower case to make sure this permission works properly.
 
 **essentials.kits.*** = Allows the player to use all the kits currently created - admin permission. and entire kits section permission.
+
+
+Messaging:
+
+**essentials.msg** = allows the player to message another player using the commands /msg ( player ) ( message ) & /m ( player ) ( message )
+
+**essentials.msg.color** = this allows the player to use coloured text when messaging a player. Colour codes normally begin with "&" and then a value such as "1-9" or "a-e"
+
+**essentials.msg.format** = allows the use of text formatting. this includes the codes: "&m" "&n" and "&l"
+
+**essentials.msg.magic** = this allows the use of crazy text formatting added to essentials. currently only includes the code: "&k"
+
+**essentials.r** = allows the player to use /r ( message ) to instantly reply to the person that messaged the sender last. ( This bypasses vanish currently ).
+
