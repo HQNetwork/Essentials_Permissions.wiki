@@ -80,3 +80,14 @@ essentials.* = Gives the player every single essentials permission available - t
 **essentials.repair** = Allows the Fixing of a Single Item ( Enchanted ) By Executing the commands "/fix" or "/repair"
 
 **essentials.repair.all** = Allows the fixing of an entire inventory of items ( including armour ) by executing the command "/fix all" or "/repair all"
+
+**essentials.antioch** = When the command "/antioch" is executed, a non-lethal tnt block will spawn next to opped players.
+
+
+## **Administration / Admin**:
+
+**essentials.vanish** = Allow The Vanishing of players using "/v" and "/vanish" - These players will still appear for ops.
+
+**essentials.vanish.total** = This Will Make A Vanished Player Invisible to opped players.
+
+**essentials.kick** = This Will Kick A Non-Opped Player Specified From The Server! Format: "/kick ( Player Kicked ) ( Reason )
