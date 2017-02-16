@@ -68,4 +68,5 @@ essentials.* = Gives the player every single essentials permission available - t
 **essentials.feed** = Saturates the players hunger completely.
 
 **essentials.heal** = Allows the player to use the /heal command
+
 **essentials.heal.exemptdelay** = Allows the player to bypass heal delays ( Config )
