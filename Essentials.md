@@ -39,3 +39,23 @@ Messaging:
 
 **essentials.r** = allows the player to use /r ( message ) to instantly reply to the person that messaged the sender last. ( This bypasses vanish currently ).
 
+**essentials.msg.console** = allows the console to appear as a player and allow messages to be sent to it. with the format: /msg "Console" ( message ).
+
+
+teleportation:
+
+**essentials.tpa** = Allows the player to send a "Request" to teleport to another player.
+
+**essentials.tpaccept** = Allows the player to accept a teleportation request sent by another player.
+
+**essentials.tpdeny** = Allows the player to deny & remove a pending request from another player.
+
+**essentials.tpahere** = Allows the player to send a request to teleport another player to their position.
+
+**essentials.tp** = Force teleports you to another player. ( Doesn't bypass /tptoggle )
+
+**essentials.tpo** = Force Teleports to another player. Ignoring the "/tptoggle" command.
+
+**essentials.tptoggle** = Toggles teleportation requests and /tp requests from being sent to you.
+
+**essentials.tp.exemptdelay** = Removes the teleportation delay set in the config, allowing instant teleportation.
