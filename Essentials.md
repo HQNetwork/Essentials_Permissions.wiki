@@ -70,3 +70,9 @@ essentials.* = Gives the player every single essentials permission available - t
 **essentials.heal** = Allows the player to use the /heal command
 
 **essentials.heal.exemptdelay** = Allows the player to bypass heal delays ( Config )
+
+**essentials.kittycannon** = Only in the original version of essentials. Fires an exploding tamed ocelot. Fun!
+
+**essentials.nuke** = Spawns a massive amount of non-lethal tnt above your head - be careful though. spamming this will make the tnt actually explode.
+
+**essentials.powertool** = Allows the binding of a command to an item. This can be any item.
