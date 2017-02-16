@@ -59,3 +59,13 @@ essentials.* = Gives the player every single essentials permission available - t
 **essentials.tptoggle** = Toggles teleportation requests and /tp requests from being sent to you.
 
 **essentials.tp.exemptdelay** = Removes the teleportation delay set in the config, allowing instant teleportation.
+
+
+## **Misc**:
+
+**essentials.fly** = Allows the player to fly like he is in creative.
+
+**essentials.feed** = Saturates the players hunger completely.
+
+**essentials.heal** = Allows the player to use the /heal command
+**essentials.heal.exemptdelay** = Allows the player to bypass heal delays ( Config )
