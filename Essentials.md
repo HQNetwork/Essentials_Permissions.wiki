@@ -1,11 +1,11 @@
-**Essentials Permissions:**
+# **Essentials Permissions:**
 
-**Core**:
+## **Core**:
 
 essentials.* = Gives the player every single essentials permission available - this is useful for admins and high ranks.
 
 
-**Warps**:
+## **Warps**:
 
 **essentials.warp** = The core warp command, will allow the player to execute /warp with no warps attached.
 
@@ -16,7 +16,7 @@ essentials.* = Gives the player every single essentials permission available - t
 **essentials.warps.(warp name)** = this will allow the player to warp to the specific warp named, when individual warp permissions are set to true in the essentials configuration
 
 
-Kits:
+## **Kits**:
 
 **essentials.kit** = allows the player to run the core /kit command - without this the kits feature will not work for non-opped players.
 
@@ -27,7 +27,7 @@ Kits:
 **essentials.kits.*** = Allows the player to use all the kits currently created - admin permission. and entire kits section permission.
 
 
-Messaging:
+## **Messaging**:
 
 **essentials.msg** = allows the player to message another player using the commands /msg ( player ) ( message ) & /m ( player ) ( message )
 
@@ -42,7 +42,7 @@ Messaging:
 **essentials.msg.console** = allows the console to appear as a player and allow messages to be sent to it. with the format: /msg "Console" ( message ).
 
 
-teleportation:
+## **teleportation**:
 
 **essentials.tpa** = Allows the player to send a "Request" to teleport to another player.
 
