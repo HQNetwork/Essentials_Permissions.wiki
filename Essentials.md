@@ -76,3 +76,7 @@ essentials.* = Gives the player every single essentials permission available - t
 **essentials.nuke** = Spawns a massive amount of non-lethal tnt above your head - be careful though. spamming this will make the tnt actually explode.
 
 **essentials.powertool** = Allows the binding of a command to an item. This can be any item.
+
+**essentials.repair** = Allows the Fixing of a Single Item ( Enchanted ) By Executing the commands "/fix" or "/repair"
+
+**essentials.repair.all** = Allows the fixing of an entire inventory of items ( including armour ) by executing the command "/fix all" or "/repair all"
