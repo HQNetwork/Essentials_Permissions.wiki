@@ -1,0 +1,1 @@
+Essentials Permissions As Of 2017 - EssentialsX And Spigot-Essentials. For 1.8+
