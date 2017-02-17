@@ -17,3 +17,9 @@ ServerSystem Permissions: ( Beta 0.6.2 )
 **serversys.gm2** = Gives the player access to the /gm 2 command - Sets the player to adventure mode.
 
 **serversys.gm3** = Gioves the player access to the /gm 3 command - sets the player to spectator mode.
+
+**serversys.afk** = Stops The Player Being AFK Kicked. Also Sends A Message to the server when /afk is ran.
+
+**serversys.check** = Allows the Checking of specific settings in the config file.
+
+**serversys.whisper** = Sends a Private Message to a specific player. Format: /whisper ( Player ) ( Message )
