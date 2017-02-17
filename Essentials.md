@@ -91,3 +91,19 @@ essentials.* = Gives the player every single essentials permission available - t
 **essentials.vanish.total** = This Will Make A Vanished Player Invisible to opped players.
 
 **essentials.kick** = This Will Kick A Non-Opped Player Specified From The Server! Format: "/kick ( Player Kicked ) ( Reason )
+
+## **Economy**:
+
+**essentials.balance** = Allows the Player To Check Their current Balance on the server
+
+**essentials.balancetop** = Allows the Player to Check All The Server(s) Top Balances.
+
+**essentials.pay** = Allows the Server to Pay Another Player a Specific Amount Of Money
+
+**essentials.eco** = The Core /eco Command Permission.
+
+**essentials.eco.give** = The Permission To Give yourself money with the format: /eco give ( player ) ( amount )
+
+**essentials.eco.reset** = The Permission To Reset Your Balance to the starting amount set in the config - Format: /eco reset (player).
+
+**essentials.balance.other** = The Permission To Check Other Player(s) Balances. - Format: /bal & /balance ( player ).
